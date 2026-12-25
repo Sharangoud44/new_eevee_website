@@ -730,85 +730,6 @@ body {
   color: white;
   position: relative;
 }
-  
-/* PROFESSIONAL FOOTER LAYOUT */
-.footer-main {
-  max-width: 1250px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: 1fr 1.5fr 1fr;
-  gap: 55px;
-  align-items: start;
-}
-
-.footer-column {
-  text-align: left;
-}
-
-.footer-column h3 {
-  color: #fff;
-  font-size: 17px;
-  font-weight: 600;
-  margin: 0 0 25px;
-}
-
-.centers-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-}
-
-.centers-grid h4 {
-  color: #ff8c00;
-  font-size: 15px;
-  margin: 0 0 12px;
-}
-
-.centers-grid a {
-  display: block;
-  color: #bbb;
-  text-decoration: none;
-  font-size: 14px;
-  margin: 0 0 13px;
-  transition: 0.3s;
-}
-
-.centers-grid a:hover,
-.footer-contact a:hover {
-  color: #ff8c00;
-}
-
-.footer-contact p {
-  color: #bbb;
-  font-size: 14px;
-  margin: 0 0 16px;
-}
-
-.footer-contact a {
-  color: #bbb;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-.footer-main .social-icons {
-  justify-content: flex-start;
-  flex-wrap: wrap;
-}
-
-@media (max-width: 768px) {
-  .footer-main {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .footer-column {
-    text-align: left;
-  }
-
-  .footer-main .social-icons {
-    justify-content: flex-start;
-  }
-}
-
 .social-container {
   display: flex;
   align-items: center;
@@ -2212,7 +2133,6 @@ textarea:-webkit-autofill{
   </div>
 </section>
 
-  
 <!-- LOCATION -->
 <section class="location-premium">
   <div class="location-content">
@@ -2232,55 +2152,25 @@ textarea:-webkit-autofill{
 </section>
 
 <!-- SOCIAL / CONTACT -->
-
-<!-- SOCIAL / CONTACT / CENTERS -->
 <section class="social" id="contact">
-  <div class="footer-main">
-
-    <!-- STAY CONNECTED -->
-    <div class="footer-column">
-      <h3>Stay Connected</h3>
+  <div class="social-container">
+    <div class="social-left">
+      <h2>Stay Connected</h2>
       <div class="social-icons">
-        <a href="https://instagram.com/eeveeprinters" target="_blank" rel="noopener">
-          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
-        </a>
-        <a href="https://youtube.com/@eeveeprinters" target="_blank" rel="noopener">
-          <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
-        </a>
-        <a href="https://www.linkedin.com/company/eevee-printers" target="_blank" rel="noopener">
-          <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn">
-        </a>
-        <a href="mailto:eeveeprinters@gmail.com">
-          <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
-        </a>
+        <a href="https://instagram.com/eeveeprinters" target="_blank" rel="noopener"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" loading="lazy" alt="Instagram"></a>
+        <a href="https://youtube.com/@eeveeprinters" target="_blank" rel="noopener"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" loading="lazy" alt="YouTube"></a>
+        <a href="https://www.linkedin.com/company/eevee-printers" target="_blank" rel="noopener"><img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" loading="lazy" alt="LinkedIn"></a>
+        <a href="mailto:eeveeprinters@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" loading="lazy" alt="Email"></a>
       </div>
     </div>
-
-    <!-- CENTERS -->
-    <div class="footer-column centers-column">
-      <h3>Centers</h3>
-
-      <div class="centers-grid">
-        <div>
-          <h4>Hyderabad</h4>
-          <a href="https://www.google.com/maps/search/?api=1&query=Eevee+Printers+Lakdikapul+Hyderabad" target="_blank" rel="noopener">Lakdikapul</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Eevee+Printers+Jubilee+Hills+Hyderabad" target="_blank" rel="noopener">Jubilee Hills</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Eevee+Printers+Kondapur+Hyderabad" target="_blank" rel="noopener">Kondapur</a>
-        </div>
-      </div>
+    <div class="divider"></div>
+    <div class="social-right">
+      <h2>Contact</h2>
+      <p>📞 <a href="tel:+919014891062" class="phone-link">+91 9014891062</a></p>
+      <p>📞 <a href="tel:+919010929471" class="phone-link">+91 9010929471</a></p>
     </div>
-
-    <!-- CONTACT -->
-    <div class="footer-column footer-contact">
-      <h3>Contact</h3>
-      <p>☎ <a href="tel:+919014891062">+91 9014891062</a></p>
-      <p>☎ <a href="tel:+919010929471">+91 9010929471</a></p>
-      <p>✉ <a href="mailto:eeveeprinters@gmail.com">eeveeprinters@gmail.com</a></p>
-    </div>
-
   </div>
 </section>
-
 
 <!-- FOOTER -->
 <footer class="footer">
