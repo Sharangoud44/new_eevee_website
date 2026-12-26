@@ -766,6 +766,87 @@ body {
   height: 120px;
   background: rgba(255,255,255,0.2);
 }
+
+
+  
+/* =========================================
+   PREMIUM BRANCHES FOOTER DESIGN
+========================================= */
+
+/* Branches column */
+.centers-column {
+  width: 300px;
+  flex: 1;
+  text-align: center;
+}
+
+/* Branches heading */
+.centers-column h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #FFB347;
+  margin-bottom: 24px;
+  letter-spacing: 0.3px;
+  text-shadow: 0 2px 12px rgba(255,179,71,0.15);
+}
+
+/* Branch names */
+.centers-grid h4 {
+  color: #F5F5F5;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 22px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Branch hover effect */
+.centers-grid h4:hover {
+  color: #FFB347;
+  transform: translateX(4px);
+}
+
+/* Both vertical divider lines */
+.social-container .divider {
+  width: 1px;
+  height: 140px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255,179,71,0.65),
+    rgba(255,255,255,0.25),
+    transparent
+  );
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 768px) {
+  .centers-column {
+    width: 100%;
+  }
+
+  .centers-column h2 {
+    font-size: 23px;
+  }
+
+  .centers-grid h4 {
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+
+  .social-container .divider {
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(255,179,71,0.65),
+      transparent
+    );
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -2165,6 +2246,10 @@ textarea:-webkit-autofill{
     </div>
 
       <!-- CENTERS -->
+        <!-- LEFT DIVIDER -->
+    <div class="divider"></div>
+
+    <!-- BRANCHES -->
     <div class="footer-column centers-column">
       <h2>Branches</h2>
 
