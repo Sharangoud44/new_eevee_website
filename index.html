@@ -773,37 +773,59 @@ body {
    PREMIUM BRANCHES FOOTER DESIGN
 ========================================= */
 
-/* Branches column */
 .centers-column {
-  width: 300px;
-  flex: 1;
+  flex: 1.5;
+  min-width: 300px;
   text-align: center;
 }
 
-/* Branches heading */
 .centers-column h2 {
   font-size: 25px;
   font-weight: 700;
   color: #FFB347;
-  margin-bottom: 24px;
-  letter-spacing: 0.3px;
-  text-shadow: 0 2px 12px rgba(255,179,71,0.15);
+  margin-bottom: 25px;
 }
 
-/* Branch names */
-.centers-grid h4 {
+.centers-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  line-height: 2;
+}
+
+.centers-grid a {
   color: #F5F5F5;
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
-  margin: 0 0 22px;
-  transition: all 0.3s ease;
-  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s ease;
 }
 
-/* Branch hover effect */
-.centers-grid h4:hover {
+.centers-grid span {
   color: #FFB347;
-  transform: translateX(4px);
+  font-size: 15px;
+}
+
+.centers-grid a:hover {
+  color: #FFB347;
+}
+
+@media screen and (max-width: 768px) {
+  .centers-column {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .centers-grid {
+    gap: 7px;
+  }
+
+  .centers-grid a {
+    font-size: 13px;
+  }
 }
 
 /* Both vertical divider lines */
@@ -2249,18 +2271,22 @@ textarea:-webkit-autofill{
         <!-- LEFT DIVIDER -->
     <div class="divider"></div>
 
-    <!-- BRANCHES -->
-    <div class="footer-column centers-column">
-      <h2>Branches</h2>
+   <!-- BRANCHES -->
+<div class="footer-column centers-column">
+  <h2>Branches</h2>
 
-      <div class="centers-grid">
-        <div>
-          <h4>Jubilee Hills</h4>
-          <h4>Lakdikapul</h4>
-          <h4>Kondapur</h4>
-        </div>
-      </div>
-    </div>
+  <div class="centers-grid">
+    <a href="/locations/jubilee-hills">Jubilee Hills</a>
+    <span>|</span>
+    <a href="/locations/lakdikapul">Lakdikapul</a>
+    <span>|</span>
+    <a href="/locations/kondapur">Kondapur</a>
+    <span>|</span>
+    <a href="/locations/warangal">Warangal</a>
+    <span>|</span>
+    <a href="/locations/karimnagar">Karimnagar</a>
+  </div>
+</div>
 
     
     <div class="divider"></div>
